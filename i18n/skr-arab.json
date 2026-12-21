@@ -1,0 +1,21 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"securehtml": "محفوظ HTML",
+	"securehtml-desc": "تہاکوں اجازت یافتہ تے محفوظ طریقے نال مرضی دا HTML شامل کرݨ ݙیندا ہے",
+	"securehtml-nokeys": "خرابی: <code>$wgSecureHTMLSecrets</code> بھریا کائنی گیا۔",
+	"securehtml-hashrequired": "خرابی: ہیش لوڑ ہے۔",
+	"securehtml-invalidhash": "خرابی: غلط ہیش۔",
+	"securehtml-input-title": "HTML ان پٹ",
+	"securehtml-generatedoutput-title": "بݨایا گیا آؤٹ پٹ",
+	"securehtml-renderedhhtml-title": "ݙکھایا گیا HTML",
+	"securehtml-form-keyname": "کلید دا ناں (اختیاری)",
+	"securehtml-form-keysecret": "کلید دا راز",
+	"securehtml-form-html": "کچا HTML",
+	"securehtml-form-submit": "بھیجو",
+	"securehtml-inputinstructions": "کلید دا ناں (اختیاری)، کلید دا راز، تے چاہیدا کچا HTML داخل کرو۔\nجے کلید دا ناں مقرر کائنی کیتا گیا، تاں <code>$wgSecureHTMLSecrets</code> وچ پہلی کلید فرض کیتی ویسی۔",
+	"securehtml-outputinstructions": "اُتے ݙتے کوڈ کوں بالکل ایویں نقل کرو تے وکی ایڈیٹر وچ پیسٹ کرو۔ جے بݨایا گیا کوڈ کم کائنی کریندا، تاں ان پٹ HTML توں سارے لائن فیڈ ہٹا تے وَل بݨاوݨ دی کوشش کرو۔"
+}
